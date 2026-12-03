@@ -1,0 +1,12 @@
+minimum_lifetime: 0
+xsl: 1
+prefetch_aliases: 1
+metatag_exclude_noindex: true
+gz: false
+chunk_size: auto
+batch_limit: 100
+path: xmlsitemap
+lastmod_format: 'Y-m-d\TH:i\Z'
+disable_cron_regeneration: false
+frontpage_priority: 1.0
+frontpage_changefreq: 86400
