@@ -4982,17 +4982,17 @@
         },
         {
             "name": "drupal/phone_international",
-            "version": "4.0.0",
+            "version": "4.0.1",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/phone_international.git",
-                "reference": "4.0.0"
+                "reference": "4.0.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/phone_international-4.0.0.zip",
-                "reference": "4.0.0",
-                "shasum": "6085f2a9daef7fa67a2c316b732dd6e1a5d73f5c"
+                "url": "https://ftp.drupal.org/files/projects/phone_international-4.0.1.zip",
+                "reference": "4.0.1",
+                "shasum": "1bbe0856761cf010e8caf2d5dac7a0cd64af1446"
             },
             "require": {
                 "drupal/core": "^10 || ^11",
@@ -5009,8 +5009,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "4.0.0",
-                    "datestamp": "1753128018",
+                    "version": "4.0.1",
+                    "datestamp": "1796305578",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
