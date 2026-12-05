@@ -386,6 +386,34 @@ display:
     display_plugin: page
     position: 1
     display_options:
+      title: 'Search for an Appearance Attorney'
+      defaults:
+        title: false
+        header: false
+        footer: false
+      header: {  }
+      footer:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: false
+          content: '<p>Displaying <strong>@start</strong> - <strong>@end</strong> of <strong>@total</strong> results</p>'
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text_custom
+          empty: true
+          content: '<a href=/receive-search/all>Search</a> All Receive Assignment Subscribers, Paid and Associate'
+          tokenize: false
       exposed_block: true
       display_extenders: {  }
       path: charter-search/%
