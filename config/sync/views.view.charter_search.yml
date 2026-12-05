@@ -237,10 +237,10 @@ display:
         type: basic
         options:
           submit_button: Apply
-          reset_button: false
+          reset_button: true
           reset_button_label: Reset
           exposed_sorts_label: 'Sort by'
-          expose_sort_order: true
+          expose_sort_order: false
           sort_asc_label: Asc
           sort_desc_label: Desc
       access:
@@ -358,7 +358,17 @@ display:
       use_ajax: true
       group_by: false
       header: {  }
-      footer: {  }
+      footer:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: result
+          empty: false
+          content: '<p>Displaying <strong>@start</strong> - <strong>@end</strong> of <strong>@total</strong> results</p>'
       display_extenders: {  }
     cache_metadata:
       max-age: -1
