@@ -7,5 +7,9 @@ _core:
 id: front
 label: 'Front page'
 tags:
+  author: CHR
   canonical_url: '[site:url]'
+  description: '[site:slogan]'
+  keywords: 'CHR, Court, Attorneys'
   shortlink: '[site:url]'
+  title: 'Home | [site:name]'
