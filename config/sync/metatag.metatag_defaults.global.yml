@@ -8,6 +8,7 @@ id: global
 label: Global
 tags:
   abstract: 'Court House Regular'
+  author: CHR
   canonical_url: '[current-page:url]'
   description: 'Court House Regular'
   keywords: 'CHR, Court, Attorneys'

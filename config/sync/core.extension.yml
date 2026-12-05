@@ -82,6 +82,9 @@ module:
   redirect: 0
   riddler: 0
   rules: 0
+  schema_metatag: 0
+  schema_organization: 0
+  schema_web_site: 0
   search: 0
   search_help: 0
   search_node: 0

@@ -128,6 +128,7 @@
         "drupal/riddler": "^3.0",
         "drupal/rules": "^4.0",
         "drupal/scheduler": "^2.2",
+        "drupal/schema_metatag": "^3.1",
         "drupal/security_review": "^3.1",
         "drupal/shs": "^3.0@beta",
         "drupal/state_machine": "^1.14",
