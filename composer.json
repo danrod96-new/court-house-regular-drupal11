@@ -113,6 +113,7 @@
         "drupal/masquerade": "^2.2",
         "drupal/message": "^1.8",
         "drupal/message_notify": "^1.5",
+        "drupal/metatag": "^2.2",
         "drupal/migrate_plus": "^6.0",
         "drupal/migrate_tools": "^6.1",
         "drupal/mimemail": "^2.0",
