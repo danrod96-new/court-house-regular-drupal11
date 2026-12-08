@@ -3,10 +3,14 @@ langcode: en
 status: true
 dependencies:
   module:
+    - block_class
     - chr_core
     - system
   theme:
     - chr_theme
+third_party_settings:
+  block_class:
+    classes: attorney-search-title
 id: chr_theme_appearanceattorneysearchintro
 theme: chr_theme
 region: content
