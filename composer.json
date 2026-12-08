@@ -87,6 +87,7 @@
         "drupal/admin_toolbar": "^3.6",
         "drupal/backup_migrate": "^5.1",
         "drupal/basecore": "^1.0",
+        "drupal/block_class": "^4.0",
         "drupal/bootstrap5": "^4.0",
         "drupal/captcha": "^2.0",
         "drupal/color": "^2.0@alpha",
