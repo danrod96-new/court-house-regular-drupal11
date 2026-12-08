@@ -1,0 +1,25 @@
+uuid: 938388a8-5824-40f4-889c-0f27b856a26a
+langcode: en
+status: true
+dependencies:
+  module:
+    - chr_core
+    - system
+  theme:
+    - chr_theme
+id: chr_theme_appearanceattorneysearchintro
+theme: chr_theme
+region: content
+weight: -4
+provider: null
+plugin: appearance_attorney_search
+settings:
+  id: appearance_attorney_search
+  label: 'Appearance Attorney Search Intro'
+  label_display: '0'
+  provider: chr_core
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/charter-search/*'
