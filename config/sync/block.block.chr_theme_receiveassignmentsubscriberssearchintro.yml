@@ -1,0 +1,25 @@
+uuid: 84741410-fabf-492f-bf47-f8462ebc11d1
+langcode: en
+status: true
+dependencies:
+  module:
+    - chr_core
+    - system
+  theme:
+    - chr_theme
+id: chr_theme_receiveassignmentsubscriberssearchintro
+theme: chr_theme
+region: content
+weight: -4
+provider: null
+plugin: receive_assignment_subscribers_search
+settings:
+  id: receive_assignment_subscribers_search
+  label: 'Receive Assignment Subscribers Search Intro'
+  label_display: '0'
+  provider: chr_core
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/receive-search/*'
