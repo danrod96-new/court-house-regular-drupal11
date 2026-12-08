@@ -88,7 +88,7 @@ class CustomViewsFilterForm extends FormBase {
     ];
 
     $form['mc']['help'] = [
-      '#markup' => '<div class="description">' . $this->t('Choose jurisdiction, plus courthouse, court and division if listed.') . '</div>',
+      '#markup' => '<div class="description"><p>' . $this->t('Choose jurisdiction, plus courthouse, court and division if listed.') . '</p></div>',
     ];
 
     // Walk the hierarchy top-down. Each level's options are the children of
