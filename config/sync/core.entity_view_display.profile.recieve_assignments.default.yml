@@ -39,14 +39,16 @@ content:
   field_facsimile_number:
     type: phone_international_formatter
     label: above
-    settings: {  }
+    settings:
+      display_format: international
     third_party_settings: {  }
     weight: 14
     region: content
   field_landline:
     type: phone_international_formatter
     label: above
-    settings: {  }
+    settings:
+      display_format: international
     third_party_settings: {  }
     weight: 10
     region: content
@@ -61,7 +63,8 @@ content:
   field_mobile_number:
     type: phone_international_formatter
     label: above
-    settings: {  }
+    settings:
+      display_format: international
     third_party_settings: {  }
     weight: 9
     region: content
