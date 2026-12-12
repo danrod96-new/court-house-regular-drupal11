@@ -18,7 +18,7 @@ dependencies:
   module:
     - comment
     - path
-    - text_with_summary
+    - text
 id: node.mass_contact.default
 targetEntityType: node
 bundle: mass_contact
@@ -158,11 +158,6 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
-  url_redirects:
-    weight: 50
-    region: content
-    settings: {  }
     third_party_settings: {  }
 hidden:
   field_mass_contact_attachments: true

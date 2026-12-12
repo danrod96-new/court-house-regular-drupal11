@@ -11,7 +11,7 @@ dependencies:
     - field.field.node.post.og_group_ref
     - node.type.post
   module:
-    - text_with_summary
+    - text
     - user
 id: node.post.teaser
 targetEntityType: node

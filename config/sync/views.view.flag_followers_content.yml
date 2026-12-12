@@ -202,7 +202,6 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - session
         - url.query_args
         - user
         - 'user.node_grants:view'
@@ -231,7 +230,6 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - session
         - url.query_args
         - user
         - 'user.node_grants:view'

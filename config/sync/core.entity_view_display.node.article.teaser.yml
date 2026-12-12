@@ -14,7 +14,7 @@ dependencies:
     - node.type.article
   module:
     - image
-    - text_with_summary
+    - text
     - user
 _core:
   default_config_hash: O8PxzfG8DOHHRu6M23kwR6TDPq_MNfYQ10Mp367ICUQ

@@ -13,7 +13,7 @@ dependencies:
     - field.field.node.profile.taxonomy_vocabulary_4
     - node.type.profile
   module:
-    - text_with_summary
+    - text
     - user
 id: node.profile.teaser
 targetEntityType: node

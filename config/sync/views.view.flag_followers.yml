@@ -321,16 +321,13 @@ display:
       footer: {  }
       display_extenders: {  }
     cache_metadata:
-      max-age: -1
+      max-age: 0
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - session
         - url.query_args
-        - user
         - user.permissions
-      tags:
-        - flag.flag.following
+      tags: {  }
   page_1:
     id: page_1
     display_title: Page
@@ -354,13 +351,10 @@ display:
         description: ''
         weight: 0
     cache_metadata:
-      max-age: -1
+      max-age: 0
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - session
         - url.query_args
-        - user
         - user.permissions
-      tags:
-        - flag.flag.following
+      tags: {  }

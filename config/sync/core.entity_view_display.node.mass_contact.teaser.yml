@@ -17,7 +17,7 @@ dependencies:
     - field.field.node.mass_contact.field_mass_contact_to
     - node.type.mass_contact
   module:
-    - text_with_summary
+    - text
     - user
 id: node.mass_contact.teaser
 targetEntityType: node

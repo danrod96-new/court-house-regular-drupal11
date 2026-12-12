@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.story.field_domain_all_affiliates
     - node.type.story
   module:
-    - text_with_summary
+    - text
     - user
 id: node.story.teaser
 targetEntityType: node

@@ -12,7 +12,7 @@ dependencies:
   module:
     - comment
     - path
-    - text_with_summary
+    - text
 id: node.virtual_law_firm.default
 targetEntityType: node
 bundle: virtual_law_firm
@@ -111,10 +111,5 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
-    third_party_settings: {  }
-  url_redirects:
-    weight: 50
-    region: content
-    settings: {  }
     third_party_settings: {  }
 hidden: {  }

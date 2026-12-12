@@ -38,3 +38,5 @@ flagTypeConfig:
   extra_permissions:
     owner: '0'
 linkTypeConfig: {  }
+is_anon_enabled: false
+cron_batch_size: 0

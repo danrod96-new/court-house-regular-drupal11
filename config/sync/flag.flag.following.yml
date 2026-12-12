@@ -35,3 +35,5 @@ flagTypeConfig:
   extra_permissions: {  }
   show_on_profile: false
 linkTypeConfig: {  }
+is_anon_enabled: false
+cron_batch_size: 0

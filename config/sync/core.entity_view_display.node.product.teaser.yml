@@ -11,7 +11,7 @@ dependencies:
     - field.field.node.product.uc_product_image
     - node.type.product
   module:
-    - text_with_summary
+    - text
     - user
 id: node.product.teaser
 targetEntityType: node

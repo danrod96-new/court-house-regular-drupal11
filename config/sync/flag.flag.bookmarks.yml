@@ -32,3 +32,5 @@ flagTypeConfig:
   show_contextual_link: false
   extra_permissions: {  }
 linkTypeConfig: {  }
+is_anon_enabled: false
+cron_batch_size: 0
