@@ -16,7 +16,7 @@ props:
       type: integer
       title: New Indicator Timestamp
     user_picture:
-      type: string
+      type: ['array', 'object', 'string', 'null']
       title: User picture URL
     user_picture_alt:
       type: string

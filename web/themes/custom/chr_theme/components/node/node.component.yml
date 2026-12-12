@@ -26,7 +26,7 @@ props:
       type: boolean
       description: 'A flag to control the visibility of the author and date information.'
     author_picture:
-      type: string
+      type: ['array', 'object', 'string', 'null']
       description: 'The URL or the path for the author picture.'
     author_name:
       type: string
@@ -38,7 +38,7 @@ props:
       type: string
       description: 'Metadata associated with the node.'
     label:
-      type: string
+      type: ['array', 'object', 'string', 'null']
       description: 'The label of the node.'
     url:
       type: ['string', 'null']
