@@ -43,6 +43,7 @@ content:
     weight: 51
     region: content
 hidden:
+  created: true
   customer_profiles: true
   field_domain_access: true
   field_domain_admin: true

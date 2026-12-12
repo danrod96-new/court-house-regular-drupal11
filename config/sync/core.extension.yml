@@ -87,6 +87,7 @@ module:
   search: 0
   search_help: 0
   search_node: 0
+  search_user: 0
   security_review: 0
   shortcut: 0
   shs: 0
@@ -97,6 +98,7 @@ module:
   taxonomy_manager: 0
   telephone: 0
   text: 0
+  text_with_summary: 0
   token: 0
   token_custom: 0
   toolbar: 0

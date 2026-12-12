@@ -15,7 +15,7 @@ dependencies:
     - comment
     - path
     - shs
-    - text
+    - text_with_summary
 id: node.profile.default
 targetEntityType: node
 bundle: profile
@@ -137,5 +137,10 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden: {  }
