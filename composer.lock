@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fe22ccfecf7adaa0c64a7cb892e2a96d",
+    "content-hash": "dc374f9ccc457ced36a29e2a949d8a3d",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -2181,10 +2181,22 @@
                 {
                     "name": "rszrama",
                     "homepage": "https://www.drupal.org/user/49344"
+                },
+                {
+                    "name": "tomtech",
+                    "homepage": "https://www.drupal.org/user/254986"
+                },
+                {
+                    "name": "zaporylie",
+                    "homepage": "https://www.drupal.org/user/1532844"
                 }
             ],
             "description": "Implements the shopping cart system and add to cart features.",
             "homepage": "https://www.drupal.org/project/commerce",
+            "keywords": [
+                "Actively maintained",
+                "E-commerce"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/commerce"
             }
@@ -2225,10 +2237,22 @@
                 {
                     "name": "rszrama",
                     "homepage": "https://www.drupal.org/user/49344"
+                },
+                {
+                    "name": "tomtech",
+                    "homepage": "https://www.drupal.org/user/254986"
+                },
+                {
+                    "name": "zaporylie",
+                    "homepage": "https://www.drupal.org/user/1532844"
                 }
             ],
             "description": "Provides configurable checkout flows.",
             "homepage": "https://www.drupal.org/project/commerce",
+            "keywords": [
+                "Actively maintained",
+                "E-commerce"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/commerce"
             }
@@ -2268,10 +2292,22 @@
                 {
                     "name": "rszrama",
                     "homepage": "https://www.drupal.org/user/49344"
+                },
+                {
+                    "name": "tomtech",
+                    "homepage": "https://www.drupal.org/user/254986"
+                },
+                {
+                    "name": "zaporylie",
+                    "homepage": "https://www.drupal.org/user/1532844"
                 }
             ],
             "description": "Provides configurable patterns for generating sequential numbers.",
             "homepage": "https://www.drupal.org/project/commerce",
+            "keywords": [
+                "Actively maintained",
+                "E-commerce"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/commerce"
             }
@@ -2316,10 +2352,22 @@
                 {
                     "name": "rszrama",
                     "homepage": "https://www.drupal.org/user/49344"
+                },
+                {
+                    "name": "tomtech",
+                    "homepage": "https://www.drupal.org/user/254986"
+                },
+                {
+                    "name": "zaporylie",
+                    "homepage": "https://www.drupal.org/user/1532844"
                 }
             ],
             "description": "Defines the Order entity and associated features.",
             "homepage": "https://www.drupal.org/project/commerce",
+            "keywords": [
+                "Actively maintained",
+                "E-commerce"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/commerce"
             }
@@ -2360,10 +2408,22 @@
                 {
                     "name": "rszrama",
                     "homepage": "https://www.drupal.org/user/49344"
+                },
+                {
+                    "name": "tomtech",
+                    "homepage": "https://www.drupal.org/user/254986"
+                },
+                {
+                    "name": "zaporylie",
+                    "homepage": "https://www.drupal.org/user/1532844"
                 }
             ],
             "description": "Provides payment functionality.",
             "homepage": "https://www.drupal.org/project/commerce",
+            "keywords": [
+                "Actively maintained",
+                "E-commerce"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/commerce"
             }
@@ -2402,10 +2462,22 @@
                 {
                     "name": "rszrama",
                     "homepage": "https://www.drupal.org/user/49344"
+                },
+                {
+                    "name": "tomtech",
+                    "homepage": "https://www.drupal.org/user/254986"
+                },
+                {
+                    "name": "zaporylie",
+                    "homepage": "https://www.drupal.org/user/1532844"
                 }
             ],
             "description": "Defines the Currency entity.",
             "homepage": "https://www.drupal.org/project/commerce",
+            "keywords": [
+                "Actively maintained",
+                "E-commerce"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/commerce"
             }
@@ -2445,10 +2517,22 @@
                 {
                     "name": "rszrama",
                     "homepage": "https://www.drupal.org/user/49344"
+                },
+                {
+                    "name": "tomtech",
+                    "homepage": "https://www.drupal.org/user/254986"
+                },
+                {
+                    "name": "zaporylie",
+                    "homepage": "https://www.drupal.org/user/1532844"
                 }
             ],
             "description": "Defines the Store entity and associated features.",
             "homepage": "https://www.drupal.org/project/commerce",
+            "keywords": [
+                "Actively maintained",
+                "E-commerce"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/commerce"
             }
@@ -8156,7 +8240,8 @@
             "version": "25.15.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/intl-tel-input/-/intl-tel-input-25.15.1.tgz"
+                "url": "https://registry.npmjs.org/intl-tel-input/-/intl-tel-input-25.15.1.tgz",
+                "shasum": "52d8275c4c6e51bedd77d42ea67dbee8a416fed6"
             },
             "type": "npm-asset",
             "license": [
